@@ -1,0 +1,20 @@
+# Compiled binaries
+BrewMenuBar
+BrewMenuBar-arm64
+BrewMenuBar-x86_64
+
+# Build artifacts
+*.o
+*.dSYM
+
+# macOS
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Xcode
+*.xcodeproj
+*.xcworkspace
+build/
+DerivedData/
